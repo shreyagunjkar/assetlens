@@ -7,3 +7,4 @@ mlflow.db
 release/
 core
 .DS_Store
+results/browser.log
