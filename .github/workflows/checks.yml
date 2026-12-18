@@ -8,5 +8,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -p test_metrics.py
+      - run: python -m unittest test_metrics test_runtime_manifest
       - run: python -m compileall -q .

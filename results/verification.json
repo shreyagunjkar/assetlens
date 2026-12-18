@@ -1,5 +1,5 @@
 {
   "command": "python -m unittest discover -p test_*.py",
-  "tests": 12,
+  "tests": 13,
   "passed": true
 }
