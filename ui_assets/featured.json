@@ -1,0 +1,90 @@
+[
+  {
+    "asset_id": "040f40e20e9344f5bd368e4db3d3b2ac",
+    "name": "Cyberpunk Car",
+    "creator": "SamTheCaribbean",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/040f40e20e9344f5bd368e4db3d3b2ac",
+    "categories": [
+      "race_car"
+    ],
+    "image": "ui_assets/040f40e20e9344f5bd368e4db3d3b2ac.jpg"
+  },
+  {
+    "asset_id": "033baf0ff0a94657841230587ad3e67b",
+    "name": "Ugly green chair",
+    "creator": "elaughli",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/033baf0ff0a94657841230587ad3e67b",
+    "categories": [
+      "armchair"
+    ],
+    "image": "ui_assets/033baf0ff0a94657841230587ad3e67b.jpg"
+  },
+  {
+    "asset_id": "54a8c3b2389346209919b86847252ebd",
+    "name": "Petit Trianon Copper 2",
+    "creator": "ideavetro",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/54a8c3b2389346209919b86847252ebd",
+    "categories": [
+      "table_lamp"
+    ],
+    "image": "ui_assets/54a8c3b2389346209919b86847252ebd.jpg"
+  },
+  {
+    "asset_id": "1e7c24861ab0453184cf78fa781e284d",
+    "name": "Vase",
+    "creator": "rhcreations",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/1e7c24861ab0453184cf78fa781e284d",
+    "categories": [
+      "vase"
+    ],
+    "image": "ui_assets/1e7c24861ab0453184cf78fa781e284d.jpg"
+  },
+  {
+    "asset_id": "02e4a202315b4f5c9261d643df6e3183",
+    "name": "Guitar",
+    "creator": "chrisstahlart",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/02e4a202315b4f5c9261d643df6e3183",
+    "categories": [
+      "guitar"
+    ],
+    "image": "ui_assets/02e4a202315b4f5c9261d643df6e3183.jpg"
+  },
+  {
+    "asset_id": "0124889ae0b740f6ab55c65650109e11",
+    "name": "Sat, 30 Nov 2019 16:08:29",
+    "creator": "newfields-3dprinting",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/0124889ae0b740f6ab55c65650109e11",
+    "categories": [
+      "chair"
+    ],
+    "image": "ui_assets/0124889ae0b740f6ab55c65650109e11.jpg"
+  },
+  {
+    "asset_id": "017e924d8918468a8c0def1a895b8f37",
+    "name": "Vas bitronconic din Ciumbrud",
+    "creator": "mihai.s",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/017e924d8918468a8c0def1a895b8f37",
+    "categories": [
+      "vase"
+    ],
+    "image": "ui_assets/017e924d8918468a8c0def1a895b8f37.jpg"
+  },
+  {
+    "asset_id": "0321b21b146546929495f7d2fa597418",
+    "name": "Acoustic  Guitar",
+    "creator": "Succex_isaac",
+    "license": "by",
+    "source": "https://sketchfab.com/3d-models/0321b21b146546929495f7d2fa597418",
+    "categories": [
+      "guitar"
+    ],
+    "image": "ui_assets/0321b21b146546929495f7d2fa597418.jpg"
+  }
+]

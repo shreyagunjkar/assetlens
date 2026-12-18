@@ -4,7 +4,7 @@ Search **6,599 public 3D assets** with a text description or reference image. Co
 
 [Streamlit app](https://shreyagunjkar-assetlens-demo-wyyro0.streamlit.app/) · [Public results explorer](https://shreyagunjkar.github.io/assetlens/) · [Deploy on free Streamlit Community Cloud](https://share.streamlit.io/deploy?repository=shreyagunjkar/assetlens&branch=main&mainModule=demo.py) · [Download inference artifacts](https://github.com/shreyagunjkar/assetlens/releases/tag/data-v1)
 
-**Status:** collection, embedding extraction, five training runs, both ablations, held-out evaluation, FAISS/API benchmarks, and 13 tests have completed locally. The public explorer serves saved results; it does not run arbitrary inference. The full Streamlit app is deployed on personal Streamlit Community Cloud. An initial missing OpenCLIP dependency was fixed in the deployment requirements; live search verification is pending. No paid cloud resources have been provisioned.
+**Status:** collection, embedding extraction, five training runs, both ablations, held-out evaluation, FAISS/API benchmarks, and 13 tests have completed locally. The public explorer serves saved results; it does not run arbitrary inference. The full Streamlit app is deployed on personal Streamlit Community Cloud. The owner confirmed live search returns asset results after the OpenCLIP deployment dependency was corrected. No paid cloud resources have been provisioned.
 
 **Scope:** embeddings represent rendered previews, not geometric or physical properties. Ground truth comes from public Objaverse-LVIS categories and source-geometry identity; these are **not human-reviewed attribute labels**. This distinction is a core limitation, not a hidden annotation claim.
 

@@ -1,0 +1,26 @@
+<style>
+:root{--ink:#182239;--muted:#768099;--accent:#6554e8;--line:#e7eaf3;--paper:#f7f8fc}
+.stApp{background:radial-gradient(ellipse at 90% 0%,#eae6ff 0%,transparent 34%),#f7f8fc}
+.block-container{max-width:1180px;padding-top:2.4rem;padding-bottom:3rem}
+header[data-testid="stHeader"]{background:rgba(247,248,252,.9)}
+h1,h2,h3{color:var(--ink);letter-spacing:-.035em}h1{font-size:clamp(2.3rem,4.4vw,3.65rem)!important;line-height:1.08!important;font-weight:750!important}
+.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:760;letter-spacing:-1px}.brandmark{display:grid;place-items:center;width:37px;height:37px;background:var(--accent);color:white;border-radius:11px;font-size:26px}.brand span:last-child{letter-spacing:0;font-size:11px;font-weight:600;color:#81889d;border-left:1px solid #d8ddeb;margin-left:7px;padding-left:17px;text-transform:uppercase}
+.hero{padding:32px 0 24px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.16em;color:var(--accent);margin-bottom:12px}.hero h1{margin:0 0 14px}.hero h1 span{color:var(--accent)}.hero p{font-size:17px;color:#6b758d;max-width:580px;line-height:1.65;margin:0}
+.stats{display:flex;gap:28px;margin:26px 0 7px}.stats div{font-size:12px;color:#858da1}.stats strong{display:block;color:#303953;font-size:20px;letter-spacing:-.04em;margin-bottom:2px}
+.st-key-search_panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px 25px 19px;box-shadow:0 9px 35px rgba(35,37,80,.045);margin-bottom:12px}
+[data-testid="stSegmentedControl"]{margin-bottom:7px}[data-testid="stForm"]{border:0!important;padding:0!important}
+[data-testid="stTextInput"] input{background:#f7f8fc!important;border-radius:11px!important;font-size:16px;padding:14px 15px!important;min-height:50px}
+[data-testid="stBaseButton-primaryFormSubmit"]{min-height:50px!important;border-radius:11px!important;font-weight:650!important}
+.st-key-examples button{background:#fff;border:1px solid #e6e8f1;border-radius:24px;font-size:12px;color:#69748b;min-height:34px;padding:4px 12px;box-shadow:none}
+.st-key-examples button:hover{background:#efedff;border-color:#cdc6fc;color:#6554e8}
+.section-label{font-size:11px;font-weight:700;letter-spacing:.12em;color:#9ba2b2;margin-top:27px;margin-bottom:9px}
+.section-heading{font-size:24px;font-weight:730;letter-spacing:-.6px;margin:4px 0;color:#202b43}.section-sub{font-size:13px;color:#8790a4;margin-bottom:18px}.query-label{color:var(--accent)}
+div[class*="st-key-asset_card_"]{background:#fff;border:1px solid #e7eaf3;border-radius:15px;padding:11px 11px 13px;transition:transform .2s,border-color .2s,box-shadow .2s}
+div[class*="st-key-asset_card_"]:hover{transform:translateY(-3px);border-color:#c6bdf6;box-shadow:0 9px 24px #2432580c}
+div[class*="st-key-asset_card_"] [data-testid="stImage"] img{height:165px!important;width:100%!important;object-fit:contain!important;background:#f0f1f5;border-radius:9px}
+.card-category{font-size:9px;text-transform:uppercase;font-weight:750;letter-spacing:.1em;color:#8f86c6;margin:6px 0 4px}.card-title{font-weight:650;color:#26324b;font-size:14px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card-credit{font-size:10px;color:#98a0b1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:5px}.rank-score{display:flex;justify-content:space-between;font-size:10px;color:#919aad;margin-top:4px}.rank-score b{color:#6554e8;font-weight:650}
+div[class*="st-key-asset_card_"] a{font-size:12px!important;width:100%!important;min-height:31px!important;border-color:#edf0f5!important;background:white!important;border-radius:7px!important;color:#616a80!important}
+.stCaption{color:#8992a7!important}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #e4e8f0;padding-top:20px;margin-top:35px;font-size:11px;color:#939bae}.footer a{color:#8073d5;text-decoration:none}
+[data-testid="stExpander"]{border-color:#e7eaf3!important;background:#fff;border-radius:12px!important;margin-top:18px}
+@media(max-width:650px){.block-container{padding:1.7rem 1rem}.brand span:last-child{display:none}.hero{padding-top:22px}.stats{gap:23px}.st-key-search_panel{padding:16px}.hero h1{font-size:2.55rem!important}}
+</style>
