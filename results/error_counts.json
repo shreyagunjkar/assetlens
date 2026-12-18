@@ -1,0 +1,16 @@
+[
+  {
+    "modality": "image",
+    "queries": 50,
+    "no_hit_at10": 30,
+    "not_top1": 42,
+    "categories": 40
+  },
+  {
+    "modality": "text",
+    "queries": 426,
+    "no_hit_at10": 11,
+    "not_top1": 131,
+    "categories": 142
+  }
+]

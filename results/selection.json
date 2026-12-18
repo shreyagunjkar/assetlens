@@ -1,0 +1,11 @@
+{
+  "criterion": "validation_text_mrr",
+  "scores": {
+    "clip": 0.7643908799843404,
+    "rank64": 0.7437534286469123,
+    "rank16": 0.7915303987790223,
+    "temp002": 0.7811818278795059
+  },
+  "winner": "rank16",
+  "checkpoint": "artifacts/rank16.pt"
+}

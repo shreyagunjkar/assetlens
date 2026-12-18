@@ -1,0 +1,12 @@
+{
+  "n": 6599,
+  "dim": 512,
+  "threads": 1,
+  "build_seconds": 0.0014171670045470819,
+  "p50_ms": 0.1606455,
+  "p95_ms": 0.1678896,
+  "serialized_bytes": 13514797,
+  "index_rss_delta_bytes": 13582336,
+  "process_rss_bytes": 79691776,
+  "ann_overlap_at10": 1.0
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.12.16",
+  "os": "macOS-26.7.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "hardware": "Apple M5 MacBook Air, 10 cores, 24 GB RAM",
+  "encoding_device": "MPS",
+  "serving_device": "CPU",
+  "torch_threads": 4,
+  "faiss_threads": 1
+}

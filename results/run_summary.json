@@ -1,0 +1,14 @@
+{
+  "assets": 6599,
+  "queries": 1759,
+  "modalities": {
+    "text": 1659,
+    "image": 100
+  },
+  "query_splits": {
+    "train": 1128,
+    "test": 476,
+    "val": 155
+  },
+  "selected": "rank16"
+}

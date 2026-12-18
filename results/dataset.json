@@ -1,0 +1,22 @@
+{
+  "assets": 6599,
+  "categories": 1069,
+  "queries": 1659,
+  "query_splits": {
+    "train": 1128,
+    "test": 426,
+    "val": 105
+  },
+  "assets_splits": {
+    "train": 4471,
+    "test": 1663,
+    "val": 465
+  },
+  "removed_or_grouped": 204,
+  "protocol": "category-disjoint split; full fixed gallery; public LVIS category labels; automatic prompts",
+  "limitations": [
+    "No human attribute judgments",
+    "Perceptual signatures do not guarantee full family deduplication",
+    "Public category annotations may be noisy"
+  ]
+}

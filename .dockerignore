@@ -1,0 +1,9 @@
+data
+artifacts
+.venv
+.git
+mlruns
+mlflow.db
+results
+release
+__pycache__

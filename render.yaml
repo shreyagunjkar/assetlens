@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: assetlens-api
+    runtime: docker
+    plan: standard
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8000
+  - type: web
+    name: assetlens-demo
+    runtime: docker
+    plan: standard
+    dockerCommand: streamlit run demo.py --server.address=0.0.0.0 --server.port=8501
+    envVars:
+      - key: PORT
+        value: 8501

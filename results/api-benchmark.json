@@ -1,0 +1,22 @@
+{
+  "text": {
+    "client_p50_ms": 12.521062504674774,
+    "client_p95_ms": 13.37626460226602,
+    "server_p95_ms": 11.291679493297123,
+    "requests": 200,
+    "concurrency": 1
+  },
+  "image": {
+    "client_p50_ms": 18.96641650091624,
+    "client_p95_ms": 20.0843502927455,
+    "server_p95_ms": 17.045100010727765,
+    "requests": 200,
+    "concurrency": 1
+  },
+  "health": {
+    "assets": 6599,
+    "status": "ok",
+    "rss_bytes": 1078018048,
+    "worker_rss_bytes": 66584576
+  }
+}
