@@ -8,3 +8,6 @@ release/
 core
 .DS_Store
 results/browser.log
+handbook/qa/
+results/featured-candidates.json
+results/featured-candidates.jpg
